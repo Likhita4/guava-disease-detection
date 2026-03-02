@@ -1,0 +1,8 @@
+venv/
+data_set/
+models/
+results/
+*.rar
+*.cpgz
+__pycache__/
+*.pyc
